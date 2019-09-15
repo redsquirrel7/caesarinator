@@ -12,7 +12,6 @@
 # By: Squ1rr3l
 # @redsquirrel_7
 
-import sys
 import argparse
 
 
