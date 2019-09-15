@@ -1,6 +1,5 @@
 # caesarinator
-Encrypts, decrypts, and bruteforces caesar ciphers.
-\nWritten in python 3 by Squ1rr3l
+Encrypts, decrypts, and bruteforces caesar ciphers. Written in python 3 by Squ1rr3l
 
 Encrypt example:
 ```
